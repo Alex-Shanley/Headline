@@ -1799,3 +1799,11 @@ thead body {
   }
 }
 
+
+@media (max-width: 480px) {
+.content .tag-line{
+  font-size: 15px;
+  padding-left: 45px;
+  padding-right: 45px;
+}
+}
