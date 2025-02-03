@@ -1788,3 +1788,13 @@ thead body {
     background-attachment: scroll;
   }
 }
+
+.Acgallery {
+  margin-top: 6rem;
+  margin-bottom: 6rem;
+  width: 100%;
+  display: block;
+  min-height: 70vh;
+  
+  padding: 2rem 0;
+}
