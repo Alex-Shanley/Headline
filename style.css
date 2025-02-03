@@ -1841,3 +1841,11 @@ thead, tbody tr {
   padding-right: 45px;
 }
 }
+
+td a {
+  color: inherit; 
+}
+
+td a:hover {
+  cursor: pointer;
+}
