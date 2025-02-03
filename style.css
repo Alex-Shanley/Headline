@@ -1693,3 +1693,98 @@ thead body {
 
 
 
+.Avic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  background: url("Images/Taylor swift background.png") no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin-top: 4rem;
+  padding: 2rem;
+}
+
+.leftcolumn, .rightcolumn {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Avic .content {
+  max-width: 50rem;
+  padding-left: 7rem;
+  text-align: left;
+}
+
+.Avic .content h3 {
+  font-size: 5rem;
+}
+
+.Avic .content p {
+  font-weight: 400;
+  font-size: 2.5rem;
+}
+
+.rightcolumn {
+  text-align: center;
+  color: #24ABCF;
+}
+
+.rightcolumn img {
+  width: 100px;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .Avic {
+    flex-direction: column; 
+    text-align: center;
+  }
+
+  .leftcolumn, .rightcolumn {
+    flex: none; 
+    width: 100%; 
+    margin-bottom: 2rem; 
+  }
+
+  .Avic .content {
+    padding-left: 2rem; 
+  }
+
+  .Avic .content h3 {
+    font-size: 3.5rem; 
+  }
+
+  .Avic .content p {
+    font-size: 1.8rem; 
+  }
+
+  .rightcolumn img {
+    width: 120px; 
+  }
+}
+
+
+@media (max-width: 480px) {
+  .Avic .content h3 {
+    font-size: 2.5rem; 
+  }
+
+  .Avic .content p {
+    font-size: 1.5rem; 
+  }
+
+  .rightcolumn img {
+    width: 100px; 
+  }
+
+  .Avic {
+    padding: 1rem;
+    background-attachment: scroll;
+  }
+}
